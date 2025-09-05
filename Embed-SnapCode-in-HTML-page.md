@@ -1,6 +1,16 @@
 # Turn any HTML element into runnable Java
 
-It's easy to turn any HTML element into a 'runnable' element just by adding a <script> tag:
+## Overview
+
+It's easy to turn any HTML element into a 'runnable' element just by adding a <script> tag.
+
+Here is an example of this running in a simple tutorial page: [learn_java.html](https://reportmill.com/shared/learn_java.html).
+
+## Add a line of <script> to your HTML
+
+Here is an example of a snippet of HTML that defines some code inside a `<pre>` tag (to preserve newlines).
+Its is followed by a `<script>` tag that calls `snapcode.js` to add a 'play button' that replaces the <pre> tag
+with a SnapCode frame.
 
 ```
   <pre id='code-sample-1'>
@@ -12,3 +22,12 @@ It's easy to turn any HTML element into a 'runnable' element just by adding a <s
       SnapCode.addPlayButtonToElementForId('code-sample-1');
   </script>
 ```
+
+## Dependency
+
+The only dependency is snapcode.js. This can be downloaded or referenced directly. If downloaded to run from your own server, you will also need lz-string-min.js
+
+snapcode.js: [https://reportmill.com/shared/snapcode.js](https://reportmill.com/shared/snapcode.js)
+
+lz-string-min.js: [https://reportmill.com/shared/lz-string.min.js](https://reportmill.com/shared/lz-string.min.js)
+

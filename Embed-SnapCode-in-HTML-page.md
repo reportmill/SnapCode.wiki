@@ -2,9 +2,11 @@
 
 ## Overview
 
-It's easy to turn any HTML element into a 'runnable' element just by adding a <script> tag.
+It's easy to turn any HTML element into a 'runnable' element just by adding a one line <script> tag.
 
 Here is an example of this running in a simple tutorial page: [learn_java.html](https://reportmill.com/shared/learn_java.html).
+
+![SnapCode_Embed](https://github.com/user-attachments/assets/61d9cf70-bd72-4a06-a9cb-a024a893536b)
 
 ## Add a line of <script> to your HTML
 

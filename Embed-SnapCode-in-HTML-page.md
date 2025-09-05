@@ -9,7 +9,7 @@ Here is an example of this running in a simple tutorial page: [learn_java.html](
 ## Add a line of <script> to your HTML
 
 Here is an example of a snippet of HTML that defines some code inside a `<pre>` tag (to preserve newlines).
-Its is followed by a `<script>` tag that calls `snapcode.js` to add a 'play button' that replaces the <pre> tag
+Its is followed by a `<script>` tag that calls `snapcode.js` to add a 'play button' that replaces the `<pre>` tag
 with a SnapCode frame.
 
 ```

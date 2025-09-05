@@ -14,3 +14,6 @@ transition to real coding.
 ## Video Demo
 
 [SnapCode Block Coding Demo Video](https://www.youtube.com/watch?v=8gPifcmTv4w)
+
+<img width="689" height="472" alt="BlockCoding" src="https://github.com/user-attachments/assets/c514026a-a7f8-4ee0-be98-5840494de2df" />
+

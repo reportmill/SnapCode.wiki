@@ -2,7 +2,8 @@
 
 ## Overview
 
-It's easy to turn any HTML element into a 'runnable' element just by adding a one line <script> tag.
+It's easy to turn any HTML element into a 'runnable' element just by referencing the `snapcode.js` script and
+adding a one line <script> tag. The resulting SnapCode frame is also editable with full IDE features.
 
 Here is an example of this running in a simple tutorial page: [learn_java.html](https://reportmill.com/shared/learn_java.html).
 

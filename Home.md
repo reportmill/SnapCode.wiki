@@ -7,6 +7,7 @@ SnapCode makes it fast and easy to start coding Java in any modern browser. Snap
 * [No install - runs in browser](https://reportmill.com/SnapCode/app)
 * [Modern IDE Features](https://reportmill.com/SnapCode/#ModernFeatures)
 * [Java REPL (Read-Eval-Print-Loop)](https://reportmill.com/SnapCode/#JavaRepl)
+* [SnapCloud web projects](https://github.com/reportmill/SnapCode/wiki/SnapCloud-web-projects)
 * [Full Featured Library Support](https://reportmill.com/SnapCode/#FullLibrary)
 * [Integrated UI Builder](https://reportmill.com/SnapCode/#UIBuilder)
 * [Block Coding support](https://github.com/reportmill/SnapCode/wiki/Java-Block-Coding-in-SnapCode)

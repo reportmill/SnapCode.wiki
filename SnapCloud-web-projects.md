@@ -2,7 +2,7 @@
 
 SnapCode can save your projects in the cloud so you can work online on any device in any location. Simply click the cloud icon on the SnapCode home page and enter your email address for an account. Then click the "New SnapCloud Project" to start a new project. After that, you can easily view and open all your SnapCloud projects on any device by running SnapCode and visiting the SnapCloud page. You can also easily share a link to your app and code by clicking the "Share SnapCloud Project" button to get a convenient link to the project that can be opened in any browser.
 
-<img width="516" height="316" alt="SnapCloud Page" src="https://github.com/user-attachments/assets/610bbb00-193e-4e84-b320-091739194f8c" />
+<img width="544" height="316" alt="SnapCloudPage" src="https://github.com/user-attachments/assets/1840c891-ebb7-474d-b584-b5260f341d07" />
 
 If you already have a local project that you want to start saving to SnapCloud, simply click on the top level folder of an open project to get the project tool, then click the "Save to SnapCloud" button. This will set your repository URL to "snapcloud:/email-path/project-name" and do an initial save/commit.
 

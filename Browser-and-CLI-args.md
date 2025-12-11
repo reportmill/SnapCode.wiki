@@ -8,16 +8,16 @@ URL in a browser or the command line with JBang.
 
 | Launch Source | Example |
 | ----          | ---- |
-| Browser URL   | `https://reportmill.com/SnapCode/app#open:https://reportmill.com/SnapCode/Samples/Charting/Charting.java` |
-| JBang Command | `jbang snapcode@reportmill open:https://reportmill.com/SnapCode/Samples/Tetris/Tetris.zip` |
+| Browser URL   | `https://reportmill.com/SnapCode/app#open:[URL]` |
+| JBang Command | `jbang snapcode@reportmill open:[URL]` |
 
-Here are some examples (using jbang for brevity):
+Here are some examples (add one of the prefixes above to run):
 
 | Launch Action | Example |
 | ----          | ---- |
-| Open web file | `jbang snapcode@reportmill open:https://reportmill.com/SnapCode/Samples/Charting/Charting.jepl` |
-| Open project Zip file | `jbang snapcode@reportmill open:https://reportmill.com/SnapCode/Samples/Tetris/Tetris.zip` |
-| Open local file | `jbang snapcode@reportmill open:/your-file-path/SomeFile.java` |
+| Open web file | `open:https://reportmill.com/SnapCode/Samples/Charting/Charting.jepl` |
+| Open project Zip file | `open:https://reportmill.com/SnapCode/Samples/Tetris/Tetris.zip` |
+| Open local file | `open:/your-file-path/SomeFile.java` |
 
 ## Open raw Java code
 

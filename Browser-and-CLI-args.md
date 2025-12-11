@@ -1,10 +1,10 @@
 SnapCode accepts launch arguments either in a browser URL or on the command line ([best with JBang](https://www.jbang.dev))
 to easily open Java files and projects.
 
-## Open any Java file or project on web or local
+## Open any Java file or project on the web
 
 You can easily open a Java file or project using the `open:` option with a URL or file path to the file. You can do this from a
-URL in a browser or the command line with JBang.
+URL in a browser or the command line with JBang. The URL can also just be a simple file path, if opening a local file.
 
 | Launch Source | Example |
 | ----          | ---- |
@@ -49,7 +49,12 @@ This URL is easy to get from the SnapCloud page in SnapCode. Here is a link to o
 ```jbang snapcode@reportmill snapcloud:/com/reportmill/jeff/Asteroids```
 
 You can also open a specific file by appending the file name after a hash ('#') char. Here is an example of opening Day3.java from
-an "Advent of Code" project:
+an "Advent of Code" project on SnapCloud:
 
 [https://reportmill.com/SnapCode/app/#snapcloud:/com/reportmill/jeff/AdventOfCode#Day3.java](https://reportmill.com/SnapCode/app/#snapcloud:/com/reportmill/jeff/AdventOfCode#Day3.java)
 
+## Coming Soon
+
+Soon SnapCode will support additional prefixes, `github:` and `gist:` to simplify references to GitHub resources.
+
+```jbang snapcode@reportmill github:/reportmill/Snaptris.zip```

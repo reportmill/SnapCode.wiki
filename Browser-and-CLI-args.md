@@ -15,9 +15,9 @@ Here are some examples (using jbang for brevity):
 
 | Launch Action | Example |
 | ----          | ---- |
-| Open web file | `jbang open:https://reportmill.com/SnapCode/Samples/Charting/Charting.jepl` |
-| Open project Zip file | `jbang open:https://reportmill.com/SnapCode/Samples/Tetris/Tetris.zip` |
-| Open local file | `jbang open:/your-file-path/SomeFile.java` |
+| Open web file | `jbang snapcode@reportmill open:https://reportmill.com/SnapCode/Samples/Charting/Charting.jepl` |
+| Open project Zip file | `jbang snapcode@reportmill open:https://reportmill.com/SnapCode/Samples/Tetris/Tetris.zip` |
+| Open local file | `jbang snapcode@reportmill open:/your-file-path/SomeFile.java` |
 
 ## Open raw Java code
 
@@ -39,14 +39,14 @@ Here is an example of Hello World:
 You can open a GitHub project just by appending the repository URL with the `.zip` or `.git` extension. Using the zip extension
 allows you to share the project without creating a whole local clone. Here is an example:
 
-[https://reportmill.com/SnapCode/app/#https://github.com/reportmill/Snaptris.zip](https://reportmill.com/SnapCode/app/#https://github.com/reportmill/Snaptris.zip)
+[https://reportmill.com/SnapCode/app/#open:https://github.com/reportmill/Snaptris.zip](https://reportmill.com/SnapCode/app/#open:https://github.com/reportmill/Snaptris.zip)
 
 ## Open SnapCloud project or file
 
 If your project is saved to SnapCloud, you can shorten the URL by just using the `snapcloud` prefix and the path to the project.
 This URL is easy to get from the SnapCloud page in SnapCode. Here is a link to open an Astroids demo:
 
-```jbang snapcloud:/com/reportmill/jeff/Asteroids```
+```jbang snapcode@reportmill snapcloud:/com/reportmill/jeff/Asteroids```
 
 You can also open a specific file by appending the file name after a hash ('#') char. Here is an example of opening Day3.java from
 an "Advent of Code" project:

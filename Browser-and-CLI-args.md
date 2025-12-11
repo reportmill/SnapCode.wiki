@@ -17,7 +17,7 @@ Here are some examples (using jbang for brevity):
 | ----          | ---- |
 | Open web file | `jbang open:https://reportmill.com/SnapCode/Samples/Charting/Charting.jepl` |
 | Open project Zip file | `jbang open:https://reportmill.com/SnapCode/Samples/Tetris/Tetris.zip` |
-| Open local file | `jbang open:/your-file-path/SomeFile.java |
+| Open local file | `jbang open:/your-file-path/SomeFile.java` |
 
 ## Open raw Java code
 

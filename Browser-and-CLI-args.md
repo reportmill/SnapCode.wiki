@@ -1,9 +1,9 @@
 SnapCode accepts launch arguments either in a browser URL or on the command line ([best with JBang](https://www.jbang.dev))
 to easily open Java files and projects.
 
-## The 'open:' option
+## Open any Java file or project on web or local
 
-You can easily open a Java file or project using the 'open:' option with a URL or file path to the file. You can do this from a
+You can easily open a Java file or project using the `open:` option with a URL or file path to the file. You can do this from a
 URL in a browser or the command line with JBang.
 
 | Launch Source | Example |
@@ -34,4 +34,22 @@ Here is an example of Hello World:
 <p>Copy URL with Tools -> Copy Web Link menu</p>
 </a>
 
+## Open GitHub project as plain Zip or full clone
+
+You can open a GitHub project just by appending the repository URL with the `.zip` or `.git` extension. Using the zip extension
+allows you to share the project without creating a whole local clone. Here is an example:
+
+[https://reportmill.com/SnapCode/app/#https://github.com/reportmill/Snaptris.zip](https://reportmill.com/SnapCode/app/#https://github.com/reportmill/Snaptris.zip)
+
+## Open SnapCloud project or file
+
+If your project is saved to SnapCloud, you can shorten the URL by just using the `snapcloud` prefix and the path to the project.
+This URL is easy to get from the SnapCloud page in SnapCode. Here is a link to open an Astroids demo:
+
+```jbang snapcloud:/com/reportmill/jeff/Asteroids```
+
+You can also open a specific file by appending the file name after a hash ('#') char. Here is an example of opening Day3.java from
+an "Advent of Code" project:
+
+[https://reportmill.com/SnapCode/app/#snapcloud:/com/reportmill/jeff/AdventOfCode#Day3.java](https://reportmill.com/SnapCode/app/#snapcloud:/com/reportmill/jeff/AdventOfCode#Day3.java)
 

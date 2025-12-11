@@ -1,0 +1,37 @@
+SnapCode accepts launch arguments either in a browser URL or on the command line ([best with JBang](https://www.jbang.dev))
+to easily open Java files and projects.
+
+## The 'open:' option
+
+You can easily open a Java file or project using the 'open:' option with a URL or file path to the file. You can do this from a
+URL in a browser or the command line with JBang.
+
+| Launch Source | Example |
+| ----          | ---- |
+| Browser URL   | `https://reportmill.com/SnapCode/app#open:https://reportmill.com/SnapCode/Samples/Charting/Charting.java` |
+| JBang Command | `jbang snapcode@reportmill open:https://reportmill.com/SnapCode/Samples/Tetris/Tetris.zip` |
+
+Here are some examples (using jbang for brevity):
+
+| Launch Action | Example |
+| ----          | ---- |
+| Open web file | `jbang open:https://reportmill.com/SnapCode/Samples/Charting/Charting.jepl` |
+| Open project Zip file | `jbang open:https://reportmill.com/SnapCode/Samples/Tetris/Tetris.zip` |
+| Open local file | `jbang open:/your-file-path/SomeFile.java |
+
+## Open raw Java code
+
+You can open raw Java code using the `java:` or `jepl:` prefix, but it has to be LZW encoded. The `jepl:` prefix is for code
+snippets (Java REPL) that run code snippets instead of full classes. The best way to get this URL is to use the Tools -> Copy Web Link
+menu item. After that, it's best to run it through a [link shortener](https://tinyurl.com).
+
+Here is an example of Hello World:
+
+[https://reportmill.com/SnapCode/app/#Jepl:JIeQdADgTglgdgFwDZwBQCIASBTJSD2ABAOr5RIAm6AlANxA](https://reportmill.com/SnapCode/app/#Jepl:JIeQdADgTglgdgFwDZwBQCIASBTJSD2ABAOr5RIAm6AlANxA)
+
+<a href="https://github.com/user-attachments/assets/060c61fd-a02e-45e6-aff2-4bcf52eab7ab" align="center">
+<img width="600" height="260" alt="CopyWebLink" src="https://github.com/user-attachments/assets/060c61fd-a02e-45e6-aff2-4bcf52eab7ab" />
+<p>Copy URL with Tools -> Copy Web Link menu</p>
+</a>
+
+
